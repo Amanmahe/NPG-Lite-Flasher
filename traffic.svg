@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="799" height="329" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="24" y="36" font-size="18" font-weight="600" fill="#1f2328">NPG Lite Flasher: downloads and traffic</text>
+<text x="776" y="36" font-size="12" fill="#59636e" text-anchor="end">updated 2026-12-07</text>
+<rect x="24" y="56" width="179" height="78" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="38" y="78" font-size="12" fill="#59636e">Downloads</text>
+<text x="38" y="108" font-size="26" font-weight="600" fill="#1f2328">48</text>
+<text x="38" y="125" font-size="11" fill="#59636e">all releases</text>
+<rect x="215" y="56" width="179" height="78" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="229" y="78" font-size="12" fill="#59636e">Page views</text>
+<text x="229" y="108" font-size="26" font-weight="600" fill="#1f2328">198</text>
+<text x="229" y="125" font-size="11" fill="#59636e">since 2026-11-23</text>
+<rect x="406" y="56" width="179" height="78" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="420" y="78" font-size="12" fill="#59636e">Visitors</text>
+<text x="420" y="108" font-size="26" font-weight="600" fill="#1f2328">9</text>
+<text x="420" y="125" font-size="11" fill="#59636e">daily uniques, summed</text>
+<rect x="597" y="56" width="179" height="78" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="611" y="78" font-size="12" fill="#59636e">Clones</text>
+<text x="611" y="108" font-size="26" font-weight="600" fill="#1f2328">133</text>
+<text x="611" y="125" font-size="11" fill="#59636e">since 2026-11-23</text>
+<text x="24" y="160" font-size="13" font-weight="600" fill="#1f2328">Page views, last 30 days</text>
+<line x1="24" y1="290" x2="494" y2="290" stroke="#d1d9e0"/>
+<text x="24" y="306" font-size="11" fill="#59636e">11-08</text>
+<text x="494" y="306" font-size="11" fill="#59636e" text-anchor="end">12-07</text>
+<text x="494" y="178" font-size="11" fill="#59636e" text-anchor="end">max 105/day</text>
+<rect x="432.8" y="186" width="12.7" height="104" rx="2" fill="#0969da"><title>2026-12-04: 105 views</title></rect>
+<rect x="448.5" y="198" width="12.7" height="92" rx="2" fill="#0969da"><title>2026-12-05: 93 views</title></rect>
+<text x="530" y="160" font-size="13" font-weight="600" fill="#1f2328">Downloads by OS</text>
+<text x="530" y="182" font-size="12" fill="#1f2328">Windows</text>
+<rect x="594" y="172" width="120" height="10" rx="3" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="594" y="172" width="32.4" height="10" rx="3" fill="#0969da"/>
+<text x="776" y="182" font-size="12" fill="#59636e" text-anchor="end">13 (27%)</text>
+<text x="530" y="202" font-size="12" fill="#1f2328">macOS</text>
+<rect x="594" y="192" width="120" height="10" rx="3" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="594" y="192" width="32.4" height="10" rx="3" fill="#0969da"/>
+<text x="776" y="202" font-size="12" fill="#59636e" text-anchor="end">13 (27%)</text>
+<text x="530" y="222" font-size="12" fill="#1f2328">Linux</text>
+<rect x="594" y="212" width="120" height="10" rx="3" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="594" y="212" width="55.2" height="10" rx="3" fill="#0969da"/>
+<text x="776" y="222" font-size="12" fill="#59636e" text-anchor="end">22 (46%)</text>
+<text x="530" y="252" font-size="13" font-weight="600" fill="#1f2328">Top referrers, last 14 days</text>
+<text x="530" y="272" font-size="12" fill="#1f2328">github.com</text>
+<text x="776" y="272" font-size="12" fill="#59636e" text-anchor="end">5 views</text>
+</svg>
